@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <meta
+      name="description"
+      content="Grahacinema.id - Platform download foto dan video premium berbayar dengan koleksi eksklusif. Bayar via DANA, OVO, GoPay, atau Bank Transfer."
+    />
+    <meta
+      name="keywords"
+      content="download foto premium, download video 4k, stock footage indonesia, konten kreator, grahacinema"
+    />
+    <meta name="author" content="Grahacinema" />
+    <meta
+      property="og:title"
+      content="Grahacinema.id | Premium Visual Content"
+    />
+    <meta
+      property="og:description"
+      content="Download foto & video 4K berkualitas. Bayar mudah via e-wallet & bank."
+    />
+    <meta property="og:type" content="website" />
+    <title>Grahacinema.id | Premium Foto & Video 4K</title>
+
+    <!-- Preconnect untuk kecepatan maksimal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <div class="logo">
+          <i class="fas fa-clapperboard"></i>
+          <span>Grahacinema<span class="dot">.</span>id</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Beranda</a></li>
+          <li><a href="#gallery" class="nav-link">Galeri</a></li>
+          <li><a href="#packages" class="nav-link">Paket</a></li>
+          <li><a href="#how-it-works" class="nav-link">Cara Order</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li>
+            <a href="https://wa.me/6285926406250" class="nav-wa" target="_blank"
+              ><i class="fab fa-whatsapp"></i> Info & Bantuan</a
+            >
+          </li>
+        </ul>
+        <div class="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-crown"></i> #1 Premium Content Platform
+          </div>
+          <h1>
+            Download Foto & Video <span class="gradient-text">Kualitas 4K</span>
+            <br />Tanpa Watermark
+          </h1>
+          <p class="hero-desc">
+            Koleksi eksklusif untuk content creator, videographer, dan desainer.
+            Bayar sekali, download selamanya. Support 24/7 via WhatsApp.
+          </p>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">800+</span>
+              <span class="stat-label">Konten Premium</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">2.5K+</span>
+              <span class="stat-label">Pelanggan Puas</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Support WA</span>
+            </div>
+          </div>
+          <div class="hero-buttons">
+            <a href="#gallery" class="btn btn-primary"
+              ><i class="fas fa-store"></i> Jelajahi Sekarang</a
+            >
+            <a href="#packages" class="btn btn-outline"
+              ><i class="fas fa-gift"></i> Lihat Paket</a
+            >
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-illustration">
+            <i class="fas fa-photo-video"></i>
+          </div>
+          <div class="floating-card-1">
+            <i class="fas fa-camera"></i> 8K Ready
+          </div>
+          <div class="floating-card-2"><i class="fas fa-video"></i> 60 FPS</div>
+          <div class="floating-card-3">
+            <i class="fas fa-wallet"></i> E-Wallet
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"
+            ><i class="fas fa-images"></i> Koleksi Kami</span
+          >
+          <h2>Galeri <span class="highlight">Premium</span></h2>
+          <p>Pilih dari ratusan foto dan video berkualitas tinggi</p>
+        </div>
+
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fas fa-th-large"></i> Semua
+          </button>
+          <button class="filter-btn" data-filter="photo">
+            <i class="fas fa-camera"></i> Foto (8)
+          </button>
+          <button class="filter-btn" data-filter="video">
+            <i class="fas fa-video"></i> Video (6)
+          </button>
+          <button class="filter-btn" data-filter="exclusive">
+            <i class="fas fa-gem"></i> Exclusive (4)
+          </button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- PACKAGES SECTION -->
+    <section id="packages" class="packages">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"
+            ><i class="fas fa-tags"></i> Hemat Lebih</span
+          >
+          <h2>Paket <span class="highlight">Spesial</span></h2>
+          <p>Dapatkan diskon hingga 57% dengan membeli paket bundle</p>
+        </div>
+        <div class="packages-grid" id="packagesGrid"></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"
+            ><i class="fas fa-rocket"></i> Mudah & Cepat</span
+          >
+          <h2>Cara <span class="highlight">Order</span></h2>
+          <p>Hanya 4 langkah, konten langsung di tangan Anda</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-icon"><i class="fas fa-hand-pointer"></i></div>
+            <h3>Pilih Konten</h3>
+            <p>Pilih foto/video favorit dari galeri</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-icon"><i class="fas fa-wallet"></i></div>
+            <h3>Pilih Metode Bayar</h3>
+            <p>DANA, OVO, GoPay, atau Transfer Bank</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-icon"><i class="fab fa-whatsapp"></i></div>
+            <h3>Konfirmasi via WA</h3>
+            <p>Kirim bukti pembayaran ke admin</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-icon"><i class="fas fa-download"></i></div>
+            <h3>Download Link</h3>
+            <p>Link dikirim langsung ke WhatsApp Anda</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAYMENT METHODS -->
+    <section class="payment-section">
+      <div class="container">
+        <div class="payment-wrapper">
+          <h3><i class="fas fa-credit-card"></i> Metode Pembayaran</h3>
+          <div class="payment-icons">
+            <div class="payment-icon">
+              <i class="fas fa-mobile-alt"></i> DANA
+            </div>
+            <div class="payment-icon">
+              <i class="fas fa-mobile-alt"></i> OVO
+            </div>
+            <div class="payment-icon"><i class="fas fa-wallet"></i> GoPay</div>
+            <div class="payment-icon">
+              <i class="fas fa-university"></i> BCA
+            </div>
+            <div class="payment-icon">
+              <i class="fas fa-university"></i> Mandiri
+            </div>
+            <div class="payment-icon">
+              <i class="fas fa-university"></i> BNI
+            </div>
+          </div>
+          <p class="payment-note">
+            <i class="fas fa-shield-alt"></i> Semua transaksi aman dan
+            terverifikasi
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-star"></i> Testimoni</span>
+          <h2>Apa Kata <span class="highlight">Pelanggan</span></h2>
+          <p>Lebih dari 2.500+ pelanggan telah menikmati konten kami</p>
+        </div>
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"
+            ><i class="fas fa-question-circle"></i> Pertanyaan</span
+          >
+          <h2>Frequently Asked <span class="highlight">Questions</span></h2>
+        </div>
+        <div class="faq-grid" id="faqGrid"></div>
+      </div>
+    </section>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3><i class="fas fa-shopping-cart"></i> Keranjang Belanja</h3>
+        <button class="close-cart"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span class="total-price" id="cartTotal">Rp 0</span>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn">
+          <i class="fas fa-credit-card"></i> Checkout Sekarang
+        </button>
+        <p class="cart-note">
+          <i class="fas fa-info-circle"></i> Link download akan dikirim via
+          WhatsApp setelah pembayaran dikonfirmasi
+        </p>
+      </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <button class="floating-cart" id="floatingCart">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- PAYMENT MODAL -->
+    <div class="modal" id="paymentModal">
+      <div class="modal-container">
+        <div class="modal-header">
+          <h3><i class="fas fa-wallet"></i> Detail Pembayaran</h3>
+          <button class="modal-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="modal-body">
+          <div class="order-summary" id="orderSummary"></div>
+          <div class="payment-methods-modal">
+            <label>Pilih Metode Pembayaran:</label>
+            <div class="payment-options" id="paymentOptions">
+              <div class="pay-option" data-method="DANA">
+                <i class="fas fa-mobile-alt"></i> DANA
+              </div>
+              <div class="pay-option" data-method="OVO">
+                <i class="fas fa-mobile-alt"></i> OVO
+              </div>
+              <div class="pay-option" data-method="GoPay">
+                <i class="fas fa-wallet"></i> GoPay
+              </div>
+              <div class="pay-option" data-method="BCA">
+                <i class="fas fa-university"></i> BCA
+              </div>
+              <div class="pay-option" data-method="Mandiri">
+                <i class="fas fa-university"></i> Mandiri
+              </div>
+              <div class="pay-option" data-method="BNI">
+                <i class="fas fa-university"></i> BNI
+              </div>
+            </div>
+            <div
+              class="payment-detail"
+              id="paymentDetail"
+              style="display: none"
+            ></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="confirm-wa-btn" id="confirmWaBtn">
+            <i class="fab fa-whatsapp"></i> Konfirmasi via WhatsApp
+          </button>
+          <p class="modal-note">
+            *Setelah konfirmasi, admin akan mengirim link download dalam 1x24
+            jam
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">
+      <div class="toast-content">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <i class="fas fa-clapperboard"></i>
+              <span>Grahacinema.id</span>
+            </div>
+            <p>
+              Platform download foto dan video premium berbayar dengan kualitas
+              terbaik untuk content creator profesional.
+            </p>
+            <div class="social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="#home">Beranda</a></li>
+              <li><a href="#gallery">Galeri</a></li>
+              <li><a href="#packages">Paket</a></li>
+              <li><a href="#how-it-works">Cara Order</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Informasi</h4>
+            <ul>
+              <li><a href="#">Kebijakan Privasi</a></li>
+              <li><a href="#">Syarat & Ketentuan</a></li>
+              <li><a href="#">Refund Policy</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Kontak</h4>
+            <ul class="contact-list">
+              <li><i class="fab fa-whatsapp"></i> +62 812-3456-7890</li>
+              <li><i class="far fa-envelope"></i> support@grahacinema.id</li>
+              <li><i class="far fa-clock"></i> 24/7 Support</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Grahacinema.id | All Rights Reserved | Hosting by GitHub
+            Pages
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
